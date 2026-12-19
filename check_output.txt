@@ -1,0 +1,29 @@
+Strict positive and negative examples passed
+Qutrit normalized Choi overlap 5/9
+4-102 positive zero-based axis 2 x=0/100 Choi witness False
+4-116 positive zero-based axis 2 x=2/100 Choi witness True
+4-143 negative zero-based axis 2 x=0/100 Choi witness False
+4-149 negative zero-based axis 1 x=0/100 Choi witness False
+4-160 positive zero-based axis 3 x=0/100 Choi witness False
+4-167 positive zero-based axis 0 x=0/100 Choi witness False
+4-168 negative zero-based axis 0 x=0/100 Choi witness False
+4-170 positive zero-based axis 0 x=0/100 Choi witness False
+4-180 positive zero-based axis 0 x=0/100 Choi witness False
+4-248 positive zero-based axis 1 x=0/100 Choi witness False
+4-3 positive zero-based axis 0 x=3/100 Choi witness True
+4-4 positive zero-based axis 3 x=5/100 Choi witness True
+4-51 positive zero-based axis 1 x=0/100 Choi witness False
+4-60 positive zero-based axis 2 x=0/100 Choi witness False
+4-7 negative zero-based axis 1 x=0/100 Choi witness False
+4-96 positive zero-based axis 3 x=0/100 Choi witness False
+6-105 positive zero-based axis 3 x=40/100 Choi witness True
+6-161 positive zero-based axis 2 x=31/100 Choi witness True
+6-201 positive zero-based axis 1 x=17/100 Choi witness True
+6-208 positive zero-based axis 2 x=0/100 Choi witness False
+6-209 negative zero-based axis 2 x=0/100 Choi witness False
+6-21 positive zero-based axis 0 x=0/100 Choi witness False
+6-23 positive zero-based axis 1 x=14/100 Choi witness False
+6-39 negative zero-based axis 1 x=0/100 Choi witness False
+6-72 positive zero-based axis 3 x=0/100 Choi witness False
+7-94 positive zero-based axis 2 x=0/100 Choi witness False
+{'positive': 20, 'Choi witness': 6, 'negative': 6}
